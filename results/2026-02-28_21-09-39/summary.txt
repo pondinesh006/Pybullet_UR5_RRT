@@ -1,0 +1,17 @@
+=== FINAL COMPARISON ===
+
+Baseline Success: 20 / 20
+Baseline Avg Time: 0.762
+Baseline Avg Length: 3.122
+Baseline Avg Nodes: 566.8
+
+APF Success: 18 / 20
+APF Avg Time: 2.119
+APF Avg Length: 3.569
+APF Avg Nodes: 849.4
+
+--- Smoothing ---
+Original Length: 3.300
+Smoothed Length: 2.124
+Nodes Before: 67
+Nodes After: 2
